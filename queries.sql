@@ -58,7 +58,7 @@ SELECT category, ROUND(AVG(price), 2) AS avg_price FROM products GROUP BY catego
 -- 10. Find the total stock per category.
 --     Name the total column total_stock.
 --     Order from most to least stock.
-SELECT category, SUM(stock) AS total_stock FROM products GROUP BY category;
+SELECT category, SUM(stock) AS total_stock FROM products GROUP BY category ORDER BY total_stock DESC;
 
 -- 11. Find the most expensive product price in each category.
 --     Name the column max_price. Order by category alphabetically.
