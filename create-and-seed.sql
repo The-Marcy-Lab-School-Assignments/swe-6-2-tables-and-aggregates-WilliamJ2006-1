@@ -48,6 +48,7 @@ CREATE TABLE bookstore (
   price       NUMERIC(6,2)  NOT NULL,
   pages       INT           NOT NULL,
   in_stock      INT  NOT NULL
+  UNIQUE(title, author);
 );
 
 
